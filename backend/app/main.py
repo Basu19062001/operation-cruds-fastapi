@@ -4,7 +4,7 @@ from uvicorn import run
 
 app = FastAPI()
 
-@app.get("/app/health", summary="Health check endpoint")
+@app.get("/api/health", summary="Health check endpoint")
 async def health_check():
     return JSONResponse(status_code=status.HTTP_200_OK, content={"status": True, "message": "Service is healthy"})
 
