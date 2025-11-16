@@ -2,7 +2,7 @@ from fastapi import FastAPI, status
 from fastapi.responses import JSONResponse
 from uvicorn import run
 
-app = FastAPI()
+app = FastAPI() 
 
 @app.get("/api/health", summary="Health check endpoint")
 async def health_check():
